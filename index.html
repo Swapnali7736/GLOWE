@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,54 +6,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GLOWÉ</title>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
-          crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>    
 
     <style>
-        /* HOME CAROUSEL */
-
-        #carouselExampleSlidesOnly {
+        #c {
             background-color: #f5eee5;
         }
 
-        #carouselExampleSlidesOnly .carousel-item {
+        #c .carousel-item {
             height: 650px;
             position: relative;
         }
 
-        /* Same image styling for both slides */
-
-        #carouselExampleSlidesOnly .carousel-item img {
+        #c .carousel-item img {
             width: 100%;
             height: 100%;
             object-fit: cover;
-            object-position:  70% 15%;
+            object-position: 70% 15%;
             display: block;
         }
 
-        /* Beige overlay */
-
-        #carouselExampleSlidesOnly .carousel-item::after {
+        #c .carousel-item::after {
             content: "";
             position: absolute;
             top: 0;
             left: 0;
             width: 100%;
             height: 100%;
-            background: linear-gradient(
-                to right,
-                rgba(245, 238, 229, 0.95),
-                rgba(245, 238, 229, 0.75) 35%,
-                transparent 70%
-            );
+            background: linear-gradient(to right,
+                    rgba(245, 238, 229, 0.95),
+                    rgba(245, 238, 229, 0.75) 35%,
+                    transparent 70%);
             z-index: 1;
         }
 
-        /* Same caption styling for both slides */
-
-        #carouselExampleSlidesOnly .carousel-caption {
+        #c .carousel-caption {
             left: 5%;
             top: 20%;
             right: auto;
@@ -64,21 +55,21 @@
             z-index: 2;
         }
 
-        #carouselExampleSlidesOnly .carousel-caption h6 {
+        #c .carousel-caption h6 {
             letter-spacing: 3px;
             color: #a56b72;
             font-weight: 600;
             margin-bottom: 20px;
         }
 
-        #carouselExampleSlidesOnly .carousel-caption h1 {
+        #c .carousel-caption h1 {
             font-family: Georgia, serif;
             font-size: 55px;
             color: #382b2b;
             line-height: 1.2;
         }
 
-        #carouselExampleSlidesOnly .carousel-caption p {
+        #c .carousel-caption p {
             color: #655454;
             font-size: 18px;
             line-height: 1.7;
@@ -86,45 +77,40 @@
             margin-bottom: 25px;
         }
 
-        #carouselExampleSlidesOnly .carousel-caption .btn {
+        #c .carousel-caption .btn {
             border-radius: 25px;
             padding: 12px 22px;
         }
-
-        /* PRODUCT CARDS */
 
         .card {
             border: none;
             box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
         }
 
-        /* MOBILE VIEW */
-
         @media (max-width: 768px) {
 
-            #carouselExampleSlidesOnly .carousel-item {
+            #c .carousel-item {
                 height: 600px;
             }
 
-            #carouselExampleSlidesOnly .carousel-item img {
+            #c .carousel-item img {
                 object-position: center;
             }
 
-            #carouselExampleSlidesOnly .carousel-caption {
+            #c .carousel-caption {
                 top: 25%;
                 left: 5%;
                 width: 85%;
             }
 
-            #carouselExampleSlidesOnly .carousel-caption h1 {
+            #c .carousel-caption h1 {
                 font-size: 38px;
             }
 
-            #carouselExampleSlidesOnly .carousel-caption p {
+            #c .carousel-caption p {
                 font-size: 15px;
             }
         }
-
     </style>
 
 </head>
@@ -139,13 +125,9 @@
 
             <a class="navbar-brand fw-bold" href="#home">GLOWÉ</a>
 
-            <button class="navbar-toggler"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#navbarSupportedContent"
-                    aria-controls="navbarSupportedContent"
-                    aria-expanded="false"
-                    aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
 
                 <span class="navbar-toggler-icon"></span>
 
@@ -161,9 +143,7 @@
 
                     <li class="nav-item dropdown">
 
-                        <a class="nav-link dropdown-toggle"
-                           href="#"
-                           data-bs-toggle="dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
                             Skincare
                         </a>
 
@@ -178,9 +158,7 @@
 
                     <li class="nav-item dropdown">
 
-                        <a class="nav-link dropdown-toggle"
-                           href="#"
-                           data-bs-toggle="dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
                             Makeup
                         </a>
 
@@ -208,10 +186,7 @@
                 </ul>
 
                 <form class="d-flex">
-                    <input class="form-control me-2"
-                           type="search"
-                           placeholder="Search products..."
-                           aria-label="Search">
+                    <input class="form-control me-2" type="search" placeholder="Search products..." aria-label="Search">
 
                     <button class="btn btn-outline-dark" type="submit">
                         Search
@@ -229,9 +204,7 @@
 
     <div class="container-fluid p-0" id="home">
 
-        <div id="carouselExampleSlidesOnly"
-             class="carousel slide"
-             data-bs-ride="carousel">
+        <div id="c" class="carousel slide" data-bs-ride="carousel">
 
             <div class="carousel-inner">
 
@@ -337,10 +310,7 @@
 
             <div class="card" style="width: 18rem;">
 
-                <img src="cleanser.jpg"
-                     class="card-img-top"
-                     style="height: 250px; object-fit: cover;"
-                     alt="Cleanser">
+                <img src="cleanser.jpg" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Cleanser">
 
                 <div class="card-body text-center">
 
@@ -350,9 +320,7 @@
                         Gentle cleanser for fresh and clean skin.
                     </p>
 
-                    <button class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#cleanserModal">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cleanserModal">
                         Explore
                     </button>
 
@@ -375,9 +343,7 @@
 
                         <h5 class="modal-title">Cleanser</h5>
 
-                        <button type="button"
-                                class="btn-close"
-                                data-bs-dismiss="modal">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
                         </button>
 
                     </div>
@@ -419,10 +385,7 @@
 
             <div class="card" style="width: 18rem;">
 
-                <img src="serum.jpg"
-                     class="card-img-top"
-                     style="height: 250px; object-fit: cover;"
-                     alt="Serum">
+                <img src="serum.jpg" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Serum">
 
                 <div class="card-body text-center">
 
@@ -432,9 +395,7 @@
                         Lightweight serum for a healthy glowing skin.
                     </p>
 
-                    <button class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#serumModal">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#serumModal">
                         Explore
                     </button>
 
@@ -457,9 +418,7 @@
 
                         <h5 class="modal-title">Serum</h5>
 
-                        <button type="button"
-                                class="btn-close"
-                                data-bs-dismiss="modal">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
                         </button>
 
                     </div>
@@ -502,10 +461,8 @@
 
             <div class="card" style="width: 18rem;">
 
-                <img src="moisturizer.jpg"
-                     class="card-img-top"
-                     style="height: 250px; object-fit: cover;"
-                     alt="Moisturizer">
+                <img src="moisturizer.jpg" class="card-img-top" style="height: 250px; object-fit: cover;"
+                    alt="Moisturizer">
 
                 <div class="card-body text-center">
 
@@ -515,9 +472,7 @@
                         Hydrate your skin and keep it soft and smooth.
                     </p>
 
-                    <button class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#moisturizerModal">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#moisturizerModal">
                         Explore
                     </button>
 
@@ -540,9 +495,7 @@
 
                         <h5 class="modal-title">Moisturizer</h5>
 
-                        <button type="button"
-                                class="btn-close"
-                                data-bs-dismiss="modal">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
                         </button>
 
                     </div>
@@ -585,10 +538,7 @@
 
             <div class="card" style="width: 18rem;">
 
-                <img src="sunscreen.jpg"
-                     class="card-img-top"
-                     style="height: 250px; object-fit: cover;"
-                     alt="Sunscreen">
+                <img src="sunscreen.jpg" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Sunscreen">
 
                 <div class="card-body text-center">
 
@@ -598,9 +548,7 @@
                         Everyday sun protection for healthy-looking skin.
                     </p>
 
-                    <button class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#sunscreenModal">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#sunscreenModal">
                         Explore
                     </button>
 
@@ -623,9 +571,7 @@
 
                         <h5 class="modal-title">Sunscreen</h5>
 
-                        <button type="button"
-                                class="btn-close"
-                                data-bs-dismiss="modal">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
                         </button>
 
                     </div>
@@ -695,10 +641,8 @@
 
             <div class="card" style="width: 18rem;">
 
-                <img src="foundation.jpg"
-                     class="card-img-top"
-                     style="height: 250px; object-fit: cover;"
-                     alt="Foundation">
+                <img src="foundation.jpg" class="card-img-top" style="height: 250px; object-fit: cover;"
+                    alt="Foundation">
 
                 <div class="card-body text-center">
 
@@ -708,9 +652,7 @@
                         Smooth and even coverage for a natural-looking finish.
                     </p>
 
-                    <button class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#foundationModal">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#foundationModal">
                         Explore
                     </button>
 
@@ -733,9 +675,7 @@
 
                         <h5 class="modal-title">Foundation</h5>
 
-                        <button type="button"
-                                class="btn-close"
-                                data-bs-dismiss="modal">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
                         </button>
 
                     </div>
@@ -778,10 +718,7 @@
 
             <div class="card" style="width: 18rem;">
 
-                <img src="lipstick.jpg"
-                     class="card-img-top"
-                     style="height: 250px; object-fit: cover;"
-                     alt="Lipstick">
+                <img src="lipstick.jpg" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Lipstick">
 
                 <div class="card-body text-center">
 
@@ -791,9 +728,7 @@
                         Add a beautiful touch of color to your lips.
                     </p>
 
-                    <button class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#lipstickModal">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#lipstickModal">
                         Explore
                     </button>
 
@@ -816,9 +751,7 @@
 
                         <h5 class="modal-title">Lipstick</h5>
 
-                        <button type="button"
-                                class="btn-close"
-                                data-bs-dismiss="modal">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
                         </button>
 
                     </div>
@@ -861,10 +794,7 @@
 
             <div class="card" style="width: 18rem;">
 
-                <img src="blush.jpg"
-                     class="card-img-top"
-                     style="height: 250px; object-fit: cover;"
-                     alt="Blush">
+                <img src="blush.jpg" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Blush">
 
                 <div class="card-body text-center">
 
@@ -874,9 +804,7 @@
                         Give your cheeks a natural and healthy glow.
                     </p>
 
-                    <button class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#blushModal">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#blushModal">
                         Explore
                     </button>
 
@@ -899,9 +827,7 @@
 
                         <h5 class="modal-title">Blush</h5>
 
-                        <button type="button"
-                                class="btn-close"
-                                data-bs-dismiss="modal">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
                         </button>
 
                     </div>
@@ -944,10 +870,7 @@
 
             <div class="card" style="width: 18rem;">
 
-                <img src="mascara.jpg"
-                     class="card-img-top"
-                     style="height: 250px; object-fit: cover;"
-                     alt="Mascara">
+                <img src="mascara.jpg" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Mascara">
 
                 <div class="card-body text-center">
 
@@ -957,9 +880,7 @@
                         Define your lashes for a bold and beautiful look.
                     </p>
 
-                    <button class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#mascaraModal">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#mascaraModal">
                         Explore
                     </button>
 
@@ -982,9 +903,7 @@
 
                         <h5 class="modal-title">Mascara</h5>
 
-                        <button type="button"
-                                class="btn-close"
-                                data-bs-dismiss="modal">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
                         </button>
 
                     </div>
@@ -1054,10 +973,8 @@
 
             <div class="card" style="width: 18rem;">
 
-                <img src="makeuptips.jpg"
-                     class="card-img-top"
-                     style="height: 250px; object-fit: cover;"
-                     alt="Skincare Routine">
+                <img src="makeuptips.jpg" class="card-img-top" style="height: 250px; object-fit: cover;"
+                    alt="Skincare Routine">
 
                 <div class="card-body text-center">
 
@@ -1067,9 +984,7 @@
                         Follow a simple daily routine for clean and healthy-looking skin.
                     </p>
 
-                    <button class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#skincareTipsModal">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#skincareTipsModal">
                         Read More
                     </button>
 
@@ -1092,9 +1007,7 @@
 
                         <h5 class="modal-title">Skincare Routine</h5>
 
-                        <button type="button"
-                                class="btn-close"
-                                data-bs-dismiss="modal">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
                         </button>
 
                     </div>
@@ -1131,10 +1044,8 @@
 
             <div class="card" style="width: 18rem;">
 
-                <img src="makeuptips2.jpg"
-                     class="card-img-top"
-                     style="height: 250px; object-fit: cover;"
-                     alt="Makeup Tips">
+                <img src="makeuptips2.jpg" class="card-img-top" style="height: 250px; object-fit: cover;"
+                    alt="Makeup Tips">
 
                 <div class="card-body text-center">
 
@@ -1144,9 +1055,7 @@
                         Learn simple makeup tips for an easy and beautiful everyday look.
                     </p>
 
-                    <button class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#makeupTipsModal">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#makeupTipsModal">
                         Read More
                     </button>
 
@@ -1169,9 +1078,7 @@
 
                         <h5 class="modal-title">Makeup Tips</h5>
 
-                        <button type="button"
-                                class="btn-close"
-                                data-bs-dismiss="modal">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
                         </button>
 
                     </div>
@@ -1208,10 +1115,8 @@
 
             <div class="card" style="width: 18rem;">
 
-                <img src="glownaturally.jpg"
-                     class="card-img-top"
-                     style="height: 250px; object-fit: cover;"
-                     alt="Natural Glow">
+                <img src="glownaturally.jpg" class="card-img-top" style="height: 250px; object-fit: cover;"
+                    alt="Natural Glow">
 
                 <div class="card-body text-center">
 
@@ -1221,9 +1126,7 @@
                         Simple healthy habits that help you maintain a natural glow.
                     </p>
 
-                    <button class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#glowModal">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#glowModal">
                         Read More
                     </button>
 
@@ -1246,9 +1149,7 @@
 
                         <h5 class="modal-title">Glow Naturally</h5>
 
-                        <button type="button"
-                                class="btn-close"
-                                data-bs-dismiss="modal">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal">
                         </button>
 
                     </div>
@@ -1301,12 +1202,8 @@
 
                 <h2 class="accordion-header" id="headingOne">
 
-                    <button class="accordion-button"
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseOne"
-                            aria-expanded="true"
-                            aria-controls="collapseOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
 
                         How often should I use a cleanser?
 
@@ -1314,10 +1211,8 @@
 
                 </h2>
 
-                <div id="collapseOne"
-                     class="accordion-collapse collapse show"
-                     aria-labelledby="headingOne"
-                     data-bs-parent="#accordionExample">
+                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                    data-bs-parent="#accordionExample">
 
                     <div class="accordion-body">
                         A cleanser can usually be used twice a day,
@@ -1335,12 +1230,8 @@
 
                 <h2 class="accordion-header" id="headingTwo">
 
-                    <button class="accordion-button collapsed"
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseTwo"
-                            aria-expanded="false"
-                            aria-controls="collapseTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
 
                         Why is sunscreen important?
 
@@ -1348,10 +1239,8 @@
 
                 </h2>
 
-                <div id="collapseTwo"
-                     class="accordion-collapse collapse"
-                     aria-labelledby="headingTwo"
-                     data-bs-parent="#accordionExample">
+                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                    data-bs-parent="#accordionExample">
 
                     <div class="accordion-body">
                         Sunscreen helps protect your skin from harmful
@@ -1369,12 +1258,8 @@
 
                 <h2 class="accordion-header" id="headingThree">
 
-                    <button class="accordion-button collapsed"
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseThree"
-                            aria-expanded="false"
-                            aria-controls="collapseThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
 
                         Can I use serum every day?
 
@@ -1382,10 +1267,8 @@
 
                 </h2>
 
-                <div id="collapseThree"
-                     class="accordion-collapse collapse"
-                     aria-labelledby="headingThree"
-                     data-bs-parent="#accordionExample">
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                    data-bs-parent="#accordionExample">
 
                     <div class="accordion-body">
                         Yes, many serums can be used daily.
@@ -1403,20 +1286,16 @@
 
     <!-- ABOUT SECTION -->
 
-    <div id="about"
-         class="container-fluid p-5"
-         style="background-image: url('about.jpg');
+    <div id="about" class="container-fluid p-5" style="background-image: url('about.jpg');
                 background-size: cover;
                 background-position: center;
                 min-height: 550px;">
 
-        <div class="row justify-content-center align-items-center"
-             style="min-height: 450px;">
+        <div class="row justify-content-center align-items-center" style="min-height: 450px;">
 
             <div class="col-md-10">
 
-                <div class="card text-center shadow"
-                     style="background-color: rgba(255,255,255,0.40);
+                <div class="card text-center shadow" style="background-color: rgba(255,255,255,0.40);
                             border: none;
                             border-radius: 20px;">
 
@@ -1548,9 +1427,7 @@
                             Name
                         </label>
 
-                        <input type="text"
-                               class="form-control"
-                               id="name">
+                        <input type="text" class="form-control" id="name">
 
                     </div>
 
@@ -1563,9 +1440,7 @@
                             Email
                         </label>
 
-                        <input type="email"
-                               class="form-control"
-                               id="email">
+                        <input type="email" class="form-control" id="email">
 
                     </div>
 
@@ -1578,9 +1453,7 @@
                             Message
                         </label>
 
-                        <textarea class="form-control"
-                                  id="message"
-                                  rows="3"></textarea>
+                        <textarea class="form-control" id="message" rows="3"></textarea>
 
                     </div>
 
@@ -1635,11 +1508,8 @@
     </footer>
 
 
-    <!-- BOOTSTRAP JAVASCRIPT -->
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-            crossorigin="anonymous"></script>
+  
 
 </body>
 
